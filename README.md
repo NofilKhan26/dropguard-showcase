@@ -16,9 +16,7 @@ Seed a self-contained live-drop scenario in one click (**Winter Championship Liv
 4. **L10n & Quest/Store Integrity:** CJK-weighted (`1.5x`) character-limit validation across EN/DE/FR/JA/KO strings.
 5. **Economy Antibodies:** Pattern matching against historical failure signatures compiled from Confluence postmortems.
 
-*UI screenshot uploading shortly.*
-
-<!-- ![Act 1 — DropGuard Pre-Flight 5-Gate Audit](assets/act1-preflight-audit.png) -->
+![Act 1 — DropGuard Pre-Flight 5-Gate Audit](assets/act1-preflight-audit.png)
 
 ---
 
@@ -27,9 +25,7 @@ Simulate a counterfactual balance tweak (such as `-15% Crafting Cost`, salvage v
 - **Deterministic Blast Radius:** Recomputes economy EV (`1.0 -> 1.1765`, flagging a `+17.65%` positive-EV infinite-coin loop), traverses native Jira `blocks` links via BFS to separate direct vs. downstream impacted tickets, and recalculates L10n overflows and triggered Economy Antibodies.
 - **Human-in-the-Loop Recovery Fork:** Generates a read-only **Preview** of `dropguard-blocked` labels, domain-routed native Jira `Sub-task` remediations (L10n, QA, Legal), and cited audit comments. Writes execute **only** after explicit human confirmation (`confirmed === true`) and record a SHA-256 integrity receipt.
 
-*UI screenshot uploading shortly.*
-
-<!-- ![Act 2 — Live Tuning Shock & Rovo Recovery Preview](assets/act2-tuning-shock-rovo.png) -->
+![Act 2 — Live Tuning Shock & Rovo Recovery Preview](assets/act2-tuning-shock-rovo.png)
 
 ---
 
@@ -38,9 +34,7 @@ Close the loop directly on Jira work items and in Confluence:
 - **Issue Clearance Panel & Separation of Duties (SoD):** On every Jira ticket, DropGuard enforces SoD anti-spoofing—blocking self-`APPROVE` when the current user is the ticket's assignee or reporter (`SEPARATION_OF_DUTIES_VIOLATION`), and requiring a `LOGGED_OVERRIDE` with written justification (`>= 10` characters) plus explicit self-override acknowledgment.
 - **Verified Confluence Audit Dossier & Immunity Loop:** After preview and human approval, DropGuard publishes diff-grounded Patch Notes + Clearance Audit Dossier to Confluence, posts a cited audit comment on the parent Epic, and compiles new **Economy Antibodies** into Forge Storage so future patches inherit the lesson automatically.
 
-*UI screenshot uploading shortly.*
-
-<!-- ![Act 3 — Issue Clearance SoD & Confluence Audit Dossier](assets/act3-sod-dossier.png) -->
+![Act 3 — Issue Clearance SoD & Confluence Audit Dossier](assets/act3-sod-dossier.png)
 
 ---
 
