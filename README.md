@@ -1,5 +1,7 @@
 # DropGuard — Live-Service Game Economy, Compliance & Patch-Shock Command Engine
 
+> **Role:** Solo Architect & Engineer · **Stack:** Node.js 22, Atlassian Forge (Native UI Kit, Jira v3, Confluence v2, Rovo Agents, Forge Storage KVS) · **Status:** Pre-release QA (Atlassian Codegeist 2026)
+
 **DropGuard** is a 100% native Atlassian Forge app (`Runs on Atlassian` eligible) that turns Confluence economy specs, regional/platform compliance rules, and historical postmortems alongside Jira live-drop epics into a deterministic release-clearance engine. It detects infinite-currency exploits, loot-box disclosure gaps, localization overflows, and cross-ticket blast radius before a live-service patch ships—with zero external servers and strict human-approval locks on every Jira or Confluence write-back.
 
 ---
@@ -14,7 +16,9 @@ Seed a self-contained live-drop scenario in one click (**Winter Championship Liv
 4. **L10n & Quest/Store Integrity:** CJK-weighted (`1.5x`) character-limit validation across EN/DE/FR/JA/KO strings.
 5. **Economy Antibodies:** Pattern matching against historical failure signatures compiled from Confluence postmortems.
 
-> `[Screenshot Placeholder — Act 1: DropGuard Command Center Tab 1 showing 15/100 Release Readiness Score, Reality Split alert, Regional Legal/Cert flags, and cited Confluence rules]`
+*UI screenshot uploading shortly.*
+
+<!-- ![Act 1 — DropGuard Pre-Flight 5-Gate Audit](assets/act1-preflight-audit.png) -->
 
 ---
 
@@ -23,7 +27,9 @@ Simulate a counterfactual balance tweak (such as `-15% Crafting Cost`, salvage v
 - **Deterministic Blast Radius:** Recomputes economy EV (`1.0 -> 1.1765`, flagging a `+17.65%` positive-EV infinite-coin loop), traverses native Jira `blocks` links via BFS to separate direct vs. downstream impacted tickets, and recalculates L10n overflows and triggered Economy Antibodies.
 - **Human-in-the-Loop Recovery Fork:** Generates a read-only **Preview** of `dropguard-blocked` labels, domain-routed native Jira `Sub-task` remediations (L10n, QA, Legal), and cited audit comments. Writes execute **only** after explicit human confirmation (`confirmed === true`) and record a SHA-256 integrity receipt.
 
-> `[Screenshot Placeholder — Act 2: Tuning Shock & Blast Radius Tab 2 + Rovo LiveOps Producer previewing the -15% crafting cost exploit loop and 9 impacted Jira tickets before human approval]`
+*UI screenshot uploading shortly.*
+
+<!-- ![Act 2 — Live Tuning Shock & Rovo Recovery Preview](assets/act2-tuning-shock-rovo.png) -->
 
 ---
 
@@ -32,7 +38,9 @@ Close the loop directly on Jira work items and in Confluence:
 - **Issue Clearance Panel & Separation of Duties (SoD):** On every Jira ticket, DropGuard enforces SoD anti-spoofing—blocking self-`APPROVE` when the current user is the ticket's assignee or reporter (`SEPARATION_OF_DUTIES_VIOLATION`), and requiring a `LOGGED_OVERRIDE` with written justification (`>= 10` characters) plus explicit self-override acknowledgment.
 - **Verified Confluence Audit Dossier & Immunity Loop:** After preview and human approval, DropGuard publishes diff-grounded Patch Notes + Clearance Audit Dossier to Confluence, posts a cited audit comment on the parent Epic, and compiles new **Economy Antibodies** into Forge Storage so future patches inherit the lesson automatically.
 
-> `[Screenshot Placeholder — Act 3: Jira Issue Clearance Panel enforcing SoD sign-off + Published Confluence Audit Dossier & registered Economy Antibody]`
+*UI screenshot uploading shortly.*
+
+<!-- ![Act 3 — Issue Clearance SoD & Confluence Audit Dossier](assets/act3-sod-dossier.png) -->
 
 ---
 
@@ -43,12 +51,12 @@ DropGuard runs 100% inside Atlassian Cloud (`nodejs22.x`, UI Kit `render: native
 ```mermaid
 flowchart LR
     subgraph Atlassian_Cloud["Atlassian Cloud Site (Runs on Atlassian)"]
-        CF["Confluence v2 API\n(Economy Spec, Legal/Cert Rules, Postmortems)"]
-        JR["Jira v3 API\n(Epics, Work Items, Subtasks, Blocks Links)"]
-        UI["Native UI Kit\n(Command Center + Issue Clearance Panel)"]
-        RV["Rovo Agent: LiveOps Producer\n(4 Forge Actions: 2 GET / 2 CREATE)"]
-        ENG["Deterministic Pure-JS Engine\n(Parser, Arbitrage Solver, 5-Gate Compliance,\nBFS Shock Propagator, Antibody Matcher)"]
-        KVS["Forge Storage KVS\n(Economy Antibodies + SHA-256 Hash-Chained Ledger)"]
+        CF["Confluence v2 API<br/>(Economy Spec, Legal/Cert Rules, Postmortems)"]
+        JR["Jira v3 API<br/>(Epics, Work Items, Subtasks, Blocks Links)"]
+        UI["Native UI Kit<br/>(Command Center + Issue Clearance Panel)"]
+        RV["Rovo Agent: LiveOps Producer<br/>(4 Forge Actions: 2 GET / 2 CREATE)"]
+        ENG["Deterministic Pure-JS Engine<br/>(Parser, Arbitrage Solver, 5-Gate Compliance,<br/>BFS Shock Propagator, Antibody Matcher)"]
+        KVS["Forge Storage KVS<br/>(Economy Antibodies + SHA-256 Hash-Chained Ledger)"]
     end
 
     CF -->|"Read Specs & Rules"| ENG
@@ -86,8 +94,9 @@ All metrics below are verified from automated test suites, microbenchmarks, and 
 
 ## Links
 
-- **YouTube Demo Video (`<4:30`):** `[YouTube Demo Video Link Placeholder]`
-- **Devpost Submission:** `[Devpost Submission Link Placeholder]`
-- **Atlassian Marketplace Listing:** `[Atlassian Marketplace Listing Link Placeholder]`
+- **YouTube Demo Video (`<4:30`):** Publishing Dec 2026 — live walkthrough available on request
+- **Devpost Submission:** Publishing Dec 2026 — live walkthrough available on request
+- **Atlassian Marketplace Listing:** Publishing Dec 2026 — live walkthrough available on request
+- **LinkedIn / Portfolio:** [Add LinkedIn / Portfolio URL]
 - **Architecture Deep-Dive:** [ARCHITECTURE.md](./ARCHITECTURE.md)
 - **Source Code:** *Private commercial repository — read-only access or a standalone deterministic engine sample available on request.*
