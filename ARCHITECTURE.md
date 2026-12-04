@@ -46,7 +46,7 @@ Every Pre-Flight Audit computes a deterministic `0–100` Release Readiness Scor
 
 ## 4. Human-in-the-Loop Mutation Locks & Separation of Duties
 
-DropGuard enforces two non-negotiable write-safety contracts across both UI Kit resolvers and Rovo `CREATE` actions (`execute-recovery-plan`, `compile-release-dossier`):
+DropGuard enforces three non-negotiable write-safety contracts across both UI Kit resolvers and Rovo `CREATE` actions (`execute-recovery-plan`, `compile-release-dossier`):
 
 1. **Preview-Then-Confirm Lock (`confirmed === true`):**
    - Every mutating action defaults to a zero-write read-only preview returning the exact target Jira keys, `dropguard-blocked` labels, native `Sub-task` creations, ADF comments, or Confluence page payload.
