@@ -91,6 +91,6 @@ All metrics below are verified from automated test suites, microbenchmarks, and 
 - **YouTube Demo Video (`<4:30`):** Publishing Dec 2026 — live walkthrough available on request
 - **Devpost Submission:** Publishing Dec 2026 — live walkthrough available on request
 - **Atlassian Marketplace Listing:** Publishing Dec 2026 — live walkthrough available on request
-- **LinkedIn / Portfolio:** [Add LinkedIn / Portfolio URL]
+- **LinkedIn:** [Nofil Khan](https://linkedin.com/in/nofilkhan26)
 - **Architecture Deep-Dive:** [ARCHITECTURE.md](./ARCHITECTURE.md)
 - **Source Code:** *Private commercial repository — read-only access or a standalone deterministic engine sample available on request.*
