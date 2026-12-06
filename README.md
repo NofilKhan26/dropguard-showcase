@@ -1,6 +1,6 @@
 # DropGuard — Live-Service Game Economy, Compliance & Patch-Shock Command Engine
 
-> **Role:** Solo Architect & Engineer · **Stack:** Node.js 22, Atlassian Forge (Native UI Kit, Jira v3, Confluence v2, Rovo Agents, Forge Storage KVS) · **Status:** Pre-release QA (Atlassian Codegeist 2026)
+> **Role:** Solo Architect & Engineer · **Stack:** Node.js 22, Atlassian Forge (Native UI Kit, Jira v3, Confluence v2, Rovo Agents, Forge Storage KVS) · **Status:** Release Verified (`v2.6.0` Dev / `v2.3.0` Prod · Atlassian Codegeist 2026)
 
 **DropGuard** is a 100% native Atlassian Forge app (`Runs on Atlassian` eligible) that turns Confluence economy specs, regional/platform compliance rules, and historical postmortems alongside Jira live-drop epics into a deterministic release-clearance engine. It detects infinite-currency exploits, loot-box disclosure gaps, localization overflows, and cross-ticket blast radius before a live-service patch ships—with zero external servers and strict human-approval locks on every Jira or Confluence write-back.
 
@@ -76,8 +76,8 @@ For a technical breakdown of the math invariants, compliance gates, concurrency 
 
 All metrics below are verified from automated test suites, microbenchmarks, and live Atlassian Cloud QA runs:
 
-- **Automated Test Coverage:** **`126/126` tests passing** across `23` suites (`0` failures, `0` skips), covering unit math, adversarial edge cases, security/mutation-lock contracts, and stress benchmarks, with `forge lint` reporting **0 issues**.
-- **Live Atlassian Cloud QA:** **`8/8` live Cloud production checks passing** (`L1`–`L8`), including a clean-site `production` distribution install and 1-click workspace seed completing in **`26.50s`** (`< 2 min` target).
+- **Automated Test Coverage:** **`147/147` tests passing** across `23` suites (`0` failures, `0` skips), covering unit math, adversarial edge cases, security/mutation-lock contracts, 48-writer CAS contention, cold-ledger safety, gateway replay, and stress benchmarks, with `forge lint` reporting **0 issues**.
+- **Live Atlassian Cloud QA:** **`8/8` live Cloud production checks passing** (`L1`–`L8`), including a clean-site `production` distribution install (`26.50s` seed) and `v2.6.0`/`v2.3.0` upgrade + recovery smoke verification (**`10.98s`** clean seed / **`3.7s`** re-seed with zero duplicates).
 - **ReDoS & Parser Hardening:** Eliminated catastrophic backtracking in Confluence recipe parsing (`40KB` stall **`>1500ms -> 0.39ms`**) and quadratic unclosed-HTML scanning (`114KB` input **`225.7ms -> 1.35ms`**).
 - **Graph & Antibody Latency:** Pruned and bounded economy cycle DFS (**`85.8ms -> 13.9ms`** on dense 50-node graphs) and pre-indexed antibody/BFS matching (**`55.1ms -> 11.8ms`** across `500` issues and `120` antibodies).
 - **Bounded Concurrency & API Efficiency:** `pool=4` bounded concurrency, metadata memoization, and bounded `429`/`502`/`503` `Retry-After` backoff cut demo seed critical HTTP waves **`35 -> 12`**, recovery waves **`30 -> 8`**, and redundant `GET /project` calls **`4 -> 0`**.
